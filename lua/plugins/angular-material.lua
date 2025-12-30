@@ -1,0 +1,35 @@
+-- Configuración opcional para Angular Material
+-- Descomenta si usas Angular Material
+
+return {
+  -- Snippets adicionales para Angular Material
+  -- {
+  --   "L3MON4D3/LuaSnip",
+  --   opts = function(_, opts)
+  --     local ls = require("luasnip")
+  --     local s = ls.snippet
+  --     local t = ls.text_node
+  --     local i = ls.insert_node
+  --
+  --     ls.add_snippets("html", {
+  --       -- mat-button
+  --       s("matbtn", {
+  --         t('<button mat-raised-button color="'),
+  --         i(1, "primary"),
+  --         t('">'),
+  --         i(2, "Click me"),
+  --         t("</button>"),
+  --       }),
+  --       -- mat-form-field
+  --       s("matfield", {
+  --         t("<mat-form-field>"),
+  --         t({ "", '  <mat-label>' }), i(1, "Label"), t("</mat-label>"),
+  --         t({ "", '  <input matInput placeholder="' }), i(2, "Placeholder"), t('" />'),
+  --         t({ "", "</mat-form-field>" }),
+  --       }),
+  --     })
+  --
+  --     return opts
+  --   end,
+  -- },
+}

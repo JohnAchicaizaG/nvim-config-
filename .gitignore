@@ -1,0 +1,21 @@
+# Ignorar archivos generados por Neovim
+*.log
+*.swp
+*.swo
+*~
+
+# Ignorar lazy-lock.json (opcional - descomenta si quieres versiones exactas)
+# lazy-lock.json
+
+# Ignorar archivos de debugging
+debug.log
+
+# Ignorar archivos temporales de macOS
+.DS_Store
+
+# Ignorar archivos de sesión
+session/
+*.vim
+
+# Archivos de LSP y cache
+.luarc.json
